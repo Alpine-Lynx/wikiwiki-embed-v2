@@ -1,0 +1,11 @@
+{
+  "name": "wikiwiki-embedbot-deploy",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
